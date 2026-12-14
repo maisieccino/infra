@@ -133,6 +133,7 @@ resource "cloudflare_record" "blog_mbell_dev" {
   type    = "CNAME"
   value   = "bell-blog.ghost.io"
   ttl     = var.dns_record_ttl
+  proxied = true
 }
 
 resource "cloudflare_record" "at_mbell_dev" {
